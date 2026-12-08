@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-acronis: backup image model.
 //!
 //! Real implementation: snapshots, differential/incremental backups, validation.

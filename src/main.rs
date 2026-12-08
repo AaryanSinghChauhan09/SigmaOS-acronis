@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-acronis — backup manager CLI.
 //!
 //! Commands:
