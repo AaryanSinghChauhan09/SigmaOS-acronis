@@ -1,6 +1,6 @@
 ---
 name: sigmaos-acronis-maintenance
-description: Maintain SigmaOS-acronis (system): backup image model.
+description: "Maintain SigmaOS-acronis (system): backup image model."
 ---
 
 # SigmaOS-acronis Maintenance & Parity Skill
