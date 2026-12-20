@@ -19,7 +19,7 @@ Use this skill whenever modifying `SigmaOS-acronis` code, tests, manifests, or d
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| Tier: Not recorded | |
+| **Tier** | Not recorded |
 | **Provides** | "component" |
 | **Depends on** | "SigmaOS-system" |
 
@@ -45,7 +45,9 @@ Use this skill whenever modifying `SigmaOS-acronis` code, tests, manifests, or d
 ### 3.2 Component-Specific Rules
 
 ### Component-Specific Rules
-<Add domain-specific rules for this component's area of operation.>
+- Keep `COMPONENT.toml` truthful (`description`, `provides`, `depends_on`) and run `make verify` in `sigmaos-work/SigmaOS/` when `[contract]` fields change.
+- Load the domain skill matching this component's area (see §7) and treat the gates in `STATUS.md` §4.1/§4.1a as the definition of done.
+- On the Debian edition, prefer apt/dpkg semantics, `--dry-run`-first destructive ops, UEFI+BIOS coverage, and preseed parity; on the Arch track, pacman/libalpm equivalents.
 
 
 ### 3.3 Build & Test Commands
