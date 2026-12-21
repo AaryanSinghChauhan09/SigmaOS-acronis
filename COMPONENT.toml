@@ -7,7 +7,7 @@ description = "backup image model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-acronis"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
