@@ -4,7 +4,7 @@ backup image model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-acronis`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
