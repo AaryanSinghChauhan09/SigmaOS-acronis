@@ -4,7 +4,7 @@ This crate is currently an empty no_std library scaffold. The only source beyond
 
 ## Overview
 
-`SigmaOS-acronis` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-acronis` — backup image model. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
