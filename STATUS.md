@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** This crate is currently an empty no_std library scaffold. The only source beyond the crate declaration is a basic arithmetic test; no Acronis backup, recovery, storage, or security functionality is implemented.
+- **Description:** backup image model.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-acronis` · Version `0.1.0` · Kind `security_core` · Category `Security`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
