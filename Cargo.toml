@@ -3,7 +3,7 @@ name = "sigmaos_acronis"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS acronis component SigmaOS-native component"
+description = "backup image model."
 
 [lib]
 name = "sigmaos_acronis"
